@@ -215,3 +215,8 @@ Before going live:
 2. Replace the placeholder Google Play / social links in `lib/site.ts`.
 3. Decide on a real email backend for the Contact/Support forms (see
    **Known Gaps**).
+
+   git add -A
+git commit -m "your message"
+git push origin main
+
